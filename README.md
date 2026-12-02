@@ -55,6 +55,27 @@ Resultados de calibración: aptos vs. rechazados.
 Facturación del período (cantidad de facturas e importe total).
 Presupuestos aceptados vs. rechazados vs. pendientes.
 Tecnologías y conceptos aplicados
+
+
+## Cómo compilarlo y ejecutarlo
+
+Requisitos: compilador de C++ con soporte para C++17 (g++ / MinGW).
+El programa está pensado para Windows (usa `cls` y `pause` en la consola).
+
+**Con g++ (desde la carpeta del proyecto):**
+
+```bash
+g++ -std=c++17 -o calibraciones.exe *.cpp
+calibraciones.exe
+```
+
+**Con CodeBlocks o ZinjaI:** crear un proyecto de consola, agregar todos los archivos `.cpp` y `.h`, y compilar con C++17.
+
+Los datos se guardan en archivos `.dat` (`clientes.dat`, `ordenes.dat`, `facturas.dat`, etc.), que el programa crea automáticamente en la carpeta desde donde se ejecuta.
+
+## Autor
+
+**Néstor Camiolo** — [LinkedIn](https://www.linkedin.com/in/nestorcamiolo94) · [GitHub](https://github.com/profmik3)
 C++ · programación orientada a objetos (encapsulamiento, herencia, composición)
 Persistencia en archivos binarios con acceso directo
 Enumeraciones para estados y magnitudes
