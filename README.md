@@ -6,19 +6,14 @@ Sistema de consola en C++ para gestionar el flujo de trabajo de un laboratorio d
 
 Proyecto grupal de la materia Laboratorio de Computación II — Tecnicatura Universitaria en Programación, UTN FRGP (2026).
 
-📸 [Agregar acá una captura del menú principal]
-
+ 
 Funcionalidades
 Clientes: alta y gestión de empresas (razón social, CUIT, dirección, teléfono y email).
 Instrumentos: registro de los instrumentos de cada cliente, con su tipo y la magnitud que miden (presión, temperatura, etc.).
 Órdenes de trabajo: núcleo del sistema. Cada ingreso genera una orden vinculada al cliente, con fechas de ingreso y cierre, administrativo que la dio de alta, técnico asignado e importe presupuestado (tomado automáticamente del precio del tipo de instrumento).
 Facturación: emisión y anulación de facturas vinculadas a la orden y al cliente.
 Personal: gestión de técnicos y administrativos por legajo.
-Ciclo de vida de una orden de trabajo
-Presupuestada ──► Aprobada ──► En calibración ──► Finalizada ──► Facturada
-      │                                               ▲              │
-      └──► Presupuesto rechazado                      └── anulación ─┘
-
+ 
 Reglas de negocio que valida el sistema:
 
 Solo se calibran órdenes aprobadas por el cliente.
